@@ -1,0 +1,38 @@
+.navbar {
+  background-color: white;
+  color: #333333;
+  width: 100%;
+  padding: 1rem;
+}
+
+.navbar-content {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.navbar-dark {
+  background-color: black;
+  color: white;
+  width: 100%;
+  padding: 1rem;
+}
+
+.custom-btn,
+.custom-btn-dark {
+  cursor: pointer;
+  font-size: medium;
+  padding: 0.5rem;
+  border-radius: 12px;
+}
+.custom-btn {
+  background-color: white;
+  color: black;
+  border: 2px solid black;
+  cursor: pointer;
+  font-size: medium;
+}
+
+.custom-btn:focus {
+  outline: none;
+}
